@@ -1,0 +1,25 @@
+Display-
+SCK  - GPIO18
+SDA  - GPIO19
+D/C  - GPIO16
+RST  - GPIO17
+CS   - GPIO15
+BLK  - GPIO20 [via a pnp transistor> Pull GPIO20 LOW to get 3.3v at BKL. Pull GP20 HIGH to get 0v at BLK]
+
+Rotary Encoder-
+S1   - GPIO7
+A    - GPIO5
+B    - GPIO6
+
+
+Switches-
+SW1  - GPIO1
+SW2  - GPIO2
+SW3  - GPIO3
+SW4  - GPIO4
+
+
+DS1302 RTC -
+CLK  - GPIO23
+DAT  - GPIO24
+RST  - GPIO25
